@@ -16,6 +16,16 @@ changelog says what changed in the diagnostic.
 
 ## [Unreleased]
 
+### Changed
+
+- **CI workflows and test dependencies updated**: `ruby/setup-ruby`
+  1.345.0, `github/codeql-action` 4.39.5,
+  `DavidAnson/markdownlint-cli2-action` 25.1.0 and
+  `ossf/scorecard-action` 2.6.0, pinned by digest
+  ([#28](https://github.com/sebastienrousseau/passmcp-action/pull/28)),
+  and `bashcov` 4.0.3 in `tests/Gemfile.lock`
+  ([#26](https://github.com/sebastienrousseau/passmcp-action/pull/26)).
+
 ## [0.0.10] — 2026-11-13
 
 ### Changed
