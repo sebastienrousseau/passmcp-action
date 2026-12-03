@@ -1,5 +1,5 @@
 #!/usr/bin/env bats
-# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0
 
 bats_require_minimum_version 1.5.0
@@ -14,7 +14,7 @@ setup() {
   export STUB_GH_LOG="${BATS_TEST_TMPDIR}/gh.log" STUB_NOTES="${BATS_TEST_TMPDIR}/notes.md"
   unset STUB_ASSETS STUB_NO_RELEASE STUB_GH_FAIL STUB_TAMPER
   cat >"${TREE}/docs/releases/v0.0.2.md" <<'EOF'
-<!-- SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com> -->
+<!-- SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
 ## Highlights ⭐️
