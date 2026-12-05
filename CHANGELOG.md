@@ -16,13 +16,13 @@ changelog says what changed in the diagnostic.
 
 ## [Unreleased]
 
-## [0.0.11] — 2026-12-05
+## [0.0.11] — 2026-12-03
 
 ### Changed
 
 - **In lockstep with passmcp 0.0.11.** The action and the GitLab template pin `ghcr.io/sebastienrousseau/passmcp@sha256:b1cf3f4b22d2d684dab84168d3d59bfea1c8a208f895c1854770db5fe3b1dac9`, the multi-arch image passmcp's release published for 0.0.11. Written by the sync workflow for passmcp's release; passmcp's own changelog says what changed in the diagnostic.
 - **CI workflows and test dependencies updated**: `ruby/setup-ruby`
-  1.345.0, `github/codeql-action` 4.39.5,
+  1.346.0, `github/codeql-action` 4.39.5,
   `DavidAnson/markdownlint-cli2-action` 25.1.0 and
   `ossf/scorecard-action` 2.6.0, pinned by digest
   ([#28](https://github.com/sebastienrousseau/passmcp-action/pull/28)),
